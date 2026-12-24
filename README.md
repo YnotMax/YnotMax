@@ -1,49 +1,60 @@
 # Olá, eu sou o Tony Max 👋
 
-**Logística, Estoque & Automação Operacional · Python · IA Aplicada · React/TypeScript · Dados**  
+**Logística, Estoque & Automação Operacional · Engenharia de Dados · Python · IA Aplicada · React/Next.js/TypeScript**  
 📍 Grande Florianópolis, SC · 🎓 Ciência da Computação (UNISUL) · 🪖 Ex-Militar do Exército Brasileiro (4 anos — 19º GAC)
 
-> Uno **vivência real de chão de estoque e centro de distribuição** com **engenharia de software, dados e agentes de IA** para eliminar trabalho manual, reduzir falhas operacionais e construir ferramentas de baixíssima fricção para equipes reais.
+> Uno **vivência real de chão de estoque e centro de distribuição** com **engenharia de software, dados e agentes de IA** para destravar informações presas em telas/planilhas arcaicas, automatizar decisões complexas e entregar ferramentas rápidas, visuais e exportáveis para quem está na operação.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Tony%20Max-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tony-max-da-silva-costa/)
 [![Email](https://img.shields.io/badge/Email-tonymaxonline%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tonymaxonline@gmail.com)
 
 ---
 
-## 🚀 Projetos Públicos em Destaque
+## 🏆 Carros-Chefe em Operações Reais, Dados & IA *(Arquitetura Privada / LGPD)*
 
-| Projeto | Foco | Stack Principal | Acesso |
+Sistemas construídos e validados em rotina real de operação (mantidos privados por confidencialidade corporativa e LGPD):
+
+- **🤖 Ecossistema de Estoque, Compras & Inventário Rápido com IA *(Vulp Air)***  
+  Arquitetura local-first (**Hermes Agent + skills determinísticas em Python + Supabase sincronizado ao ERP Bimer + Composio**) operando direto no **WhatsApp, Google Chat e E-mail** dos técnicos (zero carga cognitiva, **< US$ 5 em 2 meses de API**). Integra **módulo mobile/Bluetooth de aceleração de inventário (EAN + QR patrimonial)** com validação cadastral instantânea, consulta de estoque entre filiais, tradução de pedidos informais para códigos do ERP, fechamento automático de compras do mês e briefing matinal.  
+  ↳ *Vitrine pública do módulo mobile (com catálogo sintético):* **[Leitor de Inventário 2.0](https://github.com/YnotMax/inventario2.0)** ([Demo](https://inventario2-0-gamma.vercel.app))
+
+- **⚙️ Central Operacional InHub — Motor de Escalas, Docas & Regras CLT/Heijunka**  
+  Python + Upstash Redis + ReportLab + OpenPyXL. Ingere a **planilha de presença da empresa inteira**, filtra apenas o efetivo do turno/dia (matching fonético + LDAP/Lenel) + `Colar Triagem` incremental, e calcula automaticamente ondas de intervalo cruzando **horário real de chegada, limite legal CLT de 6h, blindagem de docas críticas, faltas do dia (Heijunka 25% sobre presentes) e nível de produtividade (Skill Tiers S/A/B/C)** — exportando **PDF A4 de 1 página, Excel `.xlsx` multi-abas, Painel TV Andon e Visão Gerencial de HC**.
+
+- **📊 Painel de Produtividade & Feedback 1:1 *(Fim dos Prints Confusos no Grupo)***  
+  Next.js 15 + React 19 + TypeScript 5 (`localStorage` zero-backend). Substitui prints manuais cheios de números difíceis de ler por um parser inteligente de `Ctrl+A / Ctrl+C` direto da tela do sistema: higieniza anomalias, isola fluxos fora da meta, descarta horas parciais para não distorcer a média, **cruza histórico de vários dias** e exporta **Card Coletivo PNG, Card Individual 1:1, Relatório PDF A4 vetorial pesquisável e CSV para Excel**.
+
+- **🎬 Fábrica de Vídeos Didáticos Programáticos *(Onboarding & Reforço Operacional)***  
+  Remotion 4 + Modelos 3D CC0 (`@remotion/three`) + Faster-Whisper + **Servidor MCP próprio em Python puro (`muse-bridge`)** + TTS offline (Kokoro). Centraliza o conhecimento de processos da empresa em um cérebro enxuto para economizar tokens e gera vídeos interativos em 1080p com **componentes LEGO 3D/React reutilizáveis** entre vídeos e 100% editáveis via código ou estúdio visual.
+
+- **📈 People Analytics & Diagnóstico de Absenteísmo 100% Client-Side *(LGPD)***  
+  React + TypeScript + SheetJS. Processa no navegador planilhas legadas de chamada diária (**52 abas · 1.290+ colaboradores**), detecta mudanças de colunas mês a mês, reconstrói setores históricos sobrescritos, calcula Absenteísmo geral/setorial, Early Turnover (`<=30/60/90d`), Fator Bradford e **exporta Workbook `.xlsx` de 4 abas com Modo Anonimizado LGPD**.
+
+---
+
+## 🌍 Projetos Públicos — Comunidade, Hackathons & Engenharia Competitiva
+
+| Projeto | Contexto & Engenharia | Stack | Links |
 |---|---|---|---|
-| **[Match Tech](https://github.com/MatchDock/match-tech)** *(Voluntariado · Hackathon Tech Floripa / Python Floripa 2026)* | Plataforma comunitária de matchmaking de equipes para hackathons (Skills Radar, Oráculo com IA e Squads) | React 19, TypeScript, Tailwind v4, Firebase, Google Gemini, Express, Zod | [App ao vivo](https://match-tech-floripa.vercel.app/) |
-| **[Leitor de Inventário 2.0](https://github.com/YnotMax/inventario2.0)** | App mobile/web multi-inventário com scanner EAN/QR, validação cadastral e modo offline sincronizado com Google Sheets | React, Vite, Web Audio API, Google Apps Script | [App ao vivo](https://inventario2-0-gamma.vercel.app) |
-| **[Módulo de Recebimento na Doca (WMS Core)](https://github.com/YnotMax/M-dulo-de-Recebimento-na-Doca)** | Conferência cega touch-friendly, captura DANFE/XML SEFAZ e auditoria de divergências | React 18, TypeScript, Vite, Tailwind CSS | [App ao vivo](https://recebemento-doca.vercel.app) |
-| **[Bolsa de Materiais](https://github.com/YnotMax/-Bolsa-de-materiais)** *(Desafio 14 · Tech Floripa)* | Almoxarifado compartilhado para evitar compras redundantes (RDE) e calcular impacto ESG (CO₂ poupado) | Node.js, Express, React, TypeScript, MongoDB, Prisma | [App ao vivo](https://bolsa-de-materiais.vercel.app) |
-| **[Pipeline ETL de Controle de Ponto](https://github.com/YnotMax/extrair-dados-planilha-back)** | Engenharia de dados em Python: transforma planilhas corporativas *wide* (`.xlsx`/`.csv`) em JSON *long* enriquecido | Python 3.10+, Pandas, OpenPyXL | [Código](https://github.com/YnotMax/extrair-dados-planilha-back) |
-| **[Logistics Manager](https://github.com/YnotMax/Game-Logistica2)** | Simulador top-down de Centro de Distribuição modelando Curva ABC, Picking, Cadeia Fria e FEFO | React 18, TypeScript, PixiJS 8, Vite | [Código](https://github.com/YnotMax/Game-Logistica2) |
-| **[Battle Board](https://github.com/YnotMax/battle-bord)** | Plataforma de analytics e motor de AI Coaching com 10 níveis de diagnóstico e crawlers automatizados | Next.js 16, React 19, Supabase PostgreSQL, Python | [App ao vivo](https://albionguilda.vercel.app) |
-| **[Roadmap Interativo de Logística](https://github.com/YnotMax/logi-study-paths)** | Trilha gamificada com 24 cursos de Supply Chain (WMS, RDC 430, Power BI, PDCA) | React 18, TypeScript, React Flow, shadcn/ui | [App ao vivo](https://roadmapdelogistica.vercel.app) |
+| **[Match Tech](https://github.com/MatchDock/match-tech)** | **Voluntariado (Python Floripa / Hackathon Tech Floripa 2026)** · Autor principal (69+ commits). Plataforma aberta de matchmaking de equipes em **Clean Architecture** com Skills Radar, listas virtualizadas e Oráculo IA. | React 19, TypeScript, Tailwind v4, Firebase, Google Gemini, Express, Zod | [App ao vivo](https://match-tech-floripa.vercel.app/) |
+| **[Bolsa de Materiais](https://github.com/YnotMax/-Bolsa-de-materiais)** | **Hackathon Desafio 14 (Equipe Multicultural/Internacional)** · Almoxarifado compartilhado com **Reserva Virtual transacional**, alerta de ociosidade antes de compras (RDE) e cálculo ESG ($\text{CO}_2\text{e}$). | Node.js, Express, React 19, TypeScript, MongoDB, Prisma | [App ao vivo](https://bolsa-de-materiais.vercel.app) |
+| **[Leitor de Inventário 2.0](https://github.com/YnotMax/inventario2.0)** | Versão aberta (dados sintéticos) do módulo mobile multi-inventário com parser regex (Patrimônio/EAN/QR), áudio via Web Audio API, fila offline e sync Google Sheets. | React, Vite, Web Audio API, Google Apps Script | [App ao vivo](https://inventario2-0-gamma.vercel.app) |
+| **[Battle Board & AI Coaching](https://github.com/YnotMax/battle-bord)** | Diagnóstico estatístico de fragilidades coletivas e individuais em combates competitivos, com crawlers automatizados e AI Coaching de 10 níveis. | Next.js 16, React 19, Supabase PostgreSQL, Python | [App ao vivo](https://albionguilda.vercel.app) |
+| **[EnergIA Design System](https://github.com/YnotMax/EnergIA-Design-System)** | **Contribuição Voluntária** · Design System interativo (11 seções), Storyboard e Wireframe Blueprint para plataforma IoT Smart Meter. | HTML5, Tailwind CSS, UI/UX Architecture | [Demo](https://energ-ia-design-system.vercel.app) |
 
 ---
 
-## 🔒 Cases Reais de Operação & Ops Tech *(Arquitetura Privada / LGPD)*
+## ⚔️ Engenharia Aplicada a Hobbies Competitivos & IA Multi-MCP
 
-Projetos aplicados a operações reais cujo código e planilhas permanecem privados por confidencialidade corporativa e proteção de dados:
-
-- **🤖 Assistente Operacional de Estoque e Compras com IA *(Implantação de Filial)***  
-  Arquitetura local-first (**Hermes Agent + skills determinísticas em Python + Supabase sincronizado ao ERP Bimer + Composio**) operando diretamente nos canais que a equipe já usa (**WhatsApp, Google Chat, Gmail, Drive, Sheets e Telegram**). Consultas de estoque entre filiais, tradução de pedidos informais para códigos oficiais do ERP, consolidação mensal de compras e briefing matinal rodando **2 meses por menos de US$ 5 em API**.
-- **📦 Suíte Ops Tech para Hub Logístico de Alto Volume *(~80 colaboradores/turno · ~722k pacotes/semana)***  
-  1. **Central Operacional de Docas & Intervalos:** Python + Upstash Redis + Vercel — Mapa de 5 zonas, motor anti-erro **Heijunka 25%** (Teoria das Restrições + Skill Tiers S/A/B/C), Visão Gerencial de HC, Painel TV Andon e exportação A4/XLSX.  
-  2. **People Analytics 100% Client-Side (LGPD):** React/TypeScript + SheetJS — Absenteísmo (toggle INSS/LIC), Early Turnover (`<=30/60/90d`), Scorecard de Agências, Simulador de ROI e Modo Anonimizado no navegador.  
-  3. **Painel de Produtividade & 1:1:** Next.js/TypeScript zero-backend — KPIs por hora, histórico multi-dias e exportação pronta para WhatsApp (PNG, PDF A4 vetorial e CSV).
-- **📱 App Mobile/Tablet de Inventário EAN + QR Code Bluetooth**  
-  Leitura dupla (EAN + QR patrimonial) via câmera ou leitor Bluetooth, validação cadastral contra ERP, modo offline resiliente e sincronização em tempo real com Google Sheets via Google Apps Script.
-- **🛡️ S.I.G.L.A. — ERP de Almoxarifado, Reposição & Tesouraria *(Projeto Pessoal · 158 commits · 216 testes)***  
-  Python 3.13 + Discord.py v2 + Supabase PostgreSQL + React 18 + Google Sheets + OCR + Agente de IA para controle automatizado de estoque, auditoria e fluxo de caixa.
+- **🛡️ S.I.G.L.A. — ERP Logístico, Visão Computacional & Tesouraria de Guilda Top Ranking *(Privado · 158 commits · 216 testes)***  
+  Python 3.13 + Discord.py v2 + Gemini Vision / Local OCR + Pillow + Supabase PostgreSQL + React 18. Lê fotos de mortes postadas no Discord via OCR, valida na API oficial do Albion Online, agrupa pedidos por jogador, notifica pagamentos, **cruza Demanda × Estoque dos Baús (MRP)** gerando lista líquida de compras para o tesoureiro evitar itens repetidos e calcula o **custo exato por jogador e por fim de semana de guerra**.
+- **🎮 Pipeline 3D Multi-MCP Automatizado**  
+  Orquestração local onde o agente (**Antigravity**) conecta simultaneamente via **MCP** o **ComfyUI** (geração 3D GPU), **Blender** (malha, rig e pivô) e **Unreal Engine** para construir assets e cenas de jogo automaticamente no PC.
 
 ---
 
-## 🛠️ Stack & Domínios
+## 🛠️ Stack Principal
 
-- **Operações & Logística:** Controle de Inventário, WMS, ERP Bimer, Estruturação de Estoque, Picking, Previsão de Demanda, Compras, Recebimento/NF-e, Gestão à Vista (Andon), Heijunka & Teoria das Restrições.
-- **Automação, Dados & IA:** Python, Pandas, OpenPyXL, ReportLab, Agentes de IA (Hermes Agent, Tool Calling, MCP), Google Gemini, Composio, Google Apps Script, SQL / Supabase (PostgreSQL).
-- **Desenvolvimento Web:** TypeScript, React, Next.js, Node.js, Express, Tailwind CSS, Prisma, MongoDB, Firebase, Vercel, Docker, Git.
+- **Operações & Logística:** Controle de Inventário, WMS, ERP Bimer, Estruturação de Estoque, Previsão de Demanda, Compras/NF-e, Gestão à Vista (Andon), Heijunka, Teoria das Restrições & Regras Operacionais/CLT.
+- **Engenharia de Dados, Automação & IA:** Python, Agentes de IA (Hermes Agent, MCP Servers em Python, Google Gemini, Composio), Faster-Whisper, Remotion, OpenPyXL, ReportLab, SheetJS, Google Apps Script, SQL / Supabase (PostgreSQL), Upstash Redis.
+- **Full-Stack Web:** TypeScript, React 19, Next.js 15/16, Node.js, Express, Tailwind CSS, MongoDB / Prisma, Firebase, Docker, Git, Vercel.
